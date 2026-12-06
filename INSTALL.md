@@ -16,6 +16,8 @@ ArchLinux: `pacman -S editorconfig-core-c`
 
 Fedora: `dnf install editorconfig`
 
+SLES/openSUSE: `zypper install editorconfig`
+
 Mac OS X users can `brew install editorconfig` with [Homebrew](http://brew.sh).
 Generally Linux users can also install with [LinuxBrew](https://github.com/Homebrew/linuxbrew)
 by `brew install editorconfig`.
@@ -37,6 +39,7 @@ and dependency [PCRE2][]. To install cmake and pcre with package manager:
 - Arch Linux: `pacman -S cmake pcre2`
 - Homebrew on OS X: `brew install cmake pcre2`
 - Ubuntu/Debian: `apt-get install cmake libpcre2-dev`
+- SLES/openSUSE: `zypper install cmake pcre2-devel`
 
 Make sure cmake is in your PATH environment variable. on Windows, you also need
 to build PCRE2 from source. If you want to build the MT version of this library,
