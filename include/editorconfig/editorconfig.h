@@ -49,6 +49,8 @@
  * property. With multiple arguments or when reading from standard input,
  * the command prints each path in square brackets before its properties.
  *
+ * @section options Options
+ *
  * @htmlonly
  * <table cellpadding="5" cellspacing="5">
  *
