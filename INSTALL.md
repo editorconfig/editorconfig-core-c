@@ -73,10 +73,11 @@ could be used when generating the project file:
     e.g. cmake -DBUILD_DOCUMENTATION=OFF .
 
     -DBUILD_STATICALLY_LINKED_EXE=[ON|OFF]  Default: OFF
-    If this option is on, the executable will be linked statically to all
-    libraries. On MSVC, this means that EditorConfig will be statically
-    linked to the executable. On GCC, this means all libraries (glibc and 
-    EditorConfig) are statically linked to the executable.
+    With OFF, the executable links against the shared EditorConfig library.
+    Both the shared library and the static archive are built and installed.
+    With ON, the executable links against the static EditorConfig library,
+    and the shared library is omitted from the default build and installation.
+    On non-Windows builds, ON also requests static linking for system libraries.
     e.g. cmake -DBUILD_STATICALLY_LINKED_EXE=ON .
 
     -DINSTALL_HTML_DOC=[ON|OFF]             Default: OFF
