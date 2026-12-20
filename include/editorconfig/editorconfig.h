@@ -34,16 +34,22 @@
 /*!
  * @page editorconfig EditorConfig Command
  *
- * @section usage Usage of the `editorconfig` command line tool
+ * @section usage Usage
  *
  * Usage: editorconfig <em>[OPTIONS]</em> FILEPATH1 [FILEPATH2 FILEPATH3 ...]
  *
- * FILEPATH can be a hyphen (-) if you want to path(s) to be read from stdin.
- * Hyphen can also be specified with other file names. In this way, both file
- * paths from stdin and the paths specified on the command line will be used.
- * If more than one path specified on the command line, or the paths are
- * reading from stdin (even only one path is read from stdin), the output
- * format would be INI format, instead of the simple "key=value" lines.
+ * The editorconfig command finds .editorconfig files that apply to each
+ * target file and prints the resulting properties. Use an absolute path for
+ * each target file. The target file does not need to exist.
+ *
+ * Use a hyphen (-) to read paths from standard input, one per line. You can
+ * combine it with paths on the command line.
+ *
+ * For a single path argument, the command prints one "key=value" line per
+ * property. With multiple arguments or when reading from standard input,
+ * the command prints each path in square brackets before its properties.
+ *
+ * @section options Options
  *
  * @htmlonly
  * <table cellpadding="5" cellspacing="5">
@@ -83,6 +89,8 @@
  * @endmanonly
  *
  * @section related Related Pages
+ *
+ * See https://editorconfig.org/ for examples and an overview of EditorConfig.
  *
  * @ref editorconfig-format
  * @manonly
